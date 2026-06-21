@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+    <head>
+      <link href='https://fonts.googleapis.com/css?family=Alice' rel='stylesheet'>
+      <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+      <style>
+        body{
+          font-family: 'Alice';
+          color: #262320;
+          background-image: url("https://i.pinimg.com/736x/52/4a/24/524a2474cea21e00407df695e0575e2e.jpg");
+          background-size: cover;
+          height: 100vh;
+          margin: 0px;
+        }
+        h2{
+          margin:0px;
+        }
+        a{
+          color:#5b2c27;
+        }
+        .window{
+          top: calc(50% - 90px);
+          left: calc(50% - 180px);
+        }
+        #welcome{
+          background-color: rgb(245, 245, 243);
+          border: solid;
+          border-radius: 10px;
+          border-color: #262320;
+          width: 200px;
+          padding: 10px 20px 20px 20px;
+          position: absolute;
+          top: 50%;
+          left: 50%; 
+          transform: translate(-50%, -50%);
+        }
+        .windowheader{
+          width: 100%;
+          display: flex;
+        }
+        #welcomeheader{
+          color: #262320;
+        }
+        #bar{
+          position: absolute;
+          width: 100%;
+          display: flex;
+          justify-content: space-between;
+          backdrop-filter: blur(20px);
+          padding: 5px;
+          background-color: rgba(0, 0, 0, 0.125);
+        }
+      </style>
+    </head>  
+  <body>
+    <div id="bar">
+      <p style="margin-left: 16px; background-color: rgb(255,255,255,0.2); padding: 8px; border-radius: 20px;">StudyOS</p>
+      <p id="timeElement" style="margin-left: 16px; background-color: rgb(255,255,255,0.2); padding: 8px; border-radius: 20px;">Time</p>
+      <p style="cursor: pointer; margin-right: 26px; margin-top:20px;" id="welcomeopen"><i class="material-icons">open_in_new</i></p>
+    </div>
+    
+    <div class="window" id="welcome">
+      <div class="windowheader">
+        <p style="cursor: pointer;" id="welcomeclose">
+          <i class="material-icons">close</i>
+        </p>
+        <p style="cursor: grab;" id="welcomeheader">
+          <i class="material-icons">drag_handle</i>
+        </p>
+      </div>
+
+      <img src="https://i.pinimg.com/736x/4f/fd/90/4ffd90ab31ea3b9c0ce5872811889a1c.jpg" style="float: right; height: 80px; padding-top: 5px;">
+      <h2>StudyOS</h2>
+      <h3>Useful links:</h3>
+      <ul>
+        <li><a href="https://www.pearsonactivelearn.com/app/home" target="_blank">Active Learn</a></li>
+        <li><a href="https://www.cgpbooks.co.uk/bookspacedemo" target="_blank">CGP textbooks</a></li>
+      </ul>
+      <p>Lock inn</p>
+    </div>
+
+    <script src="script.js"></script>
+
+  </body>
+
+</html>
